@@ -24,3 +24,10 @@ Geliştirme sürecinde ele aldığım ilk prototip üzerinden Figma tarafında d
 Çizilen tasarımlar Figma community'de Shadcn UI kütüphanesinin component sisteminin yer aldığı dosya referans alınarak oluşturuldu.
 
 Figma dosyasına erişmek için: https://www.figma.com/design/SUkTQwH0uMXrgzIEu7rLke/Paymore-Dashboard?node-id=102-966&t=wlV9nFrctBz0VQsi-1
+
+
+## Ek Bilgiler
+
+Üst menüde yer alan Simülasyon Paneli ile mock data ekleyip kaldırılabilir.
+
+client/src/data klasörü altında mock data JSON'larına erişilebilir.
