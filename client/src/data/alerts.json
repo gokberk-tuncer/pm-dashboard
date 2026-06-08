@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ALT-001",
+    "deviceId": "PMR-1003",
+    "merchantName": "Fast Shop",
+    "severity": "Critical",
+    "message": "PMR-1003 cihazının bağlantısı 45 dakikadır kesik.",
+    "timestamp": "2026-06-08T16:15:00",
+    "category": "Telemetry"
+  },
+  {
+    "id": "ALT-002",
+    "deviceId": "PMR-1002",
+    "merchantName": "City Cafe",
+    "severity": "Warning",
+    "message": "City Cafe işyerinde başarısız ödeme oranı %15'in üzerine çıktı.",
+    "timestamp": "2026-06-08T16:08:00",
+    "category": "Payment"
+  },
+  {
+    "id": "ALT-003",
+    "deviceId": "PMR-1003",
+    "merchantName": "Fast Shop",
+    "severity": "Critical",
+    "message": "PMR-1003 cihazının batarya seviyesi %10'un altına düştü (Şu an %8).",
+    "timestamp": "2026-06-08T15:30:00",
+    "category": "Telemetry"
+  },
+  {
+    "id": "ALT-004",
+    "deviceId": "PMR-1014",
+    "merchantName": "Fast Shop",
+    "severity": "Critical",
+    "message": "PMR-1014 terminali batarya bitmesi nedeniyle çevrimdışı oldu.",
+    "timestamp": "2026-06-08T12:00:00",
+    "category": "Telemetry"
+  },
+  {
+    "id": "ALT-005",
+    "deviceId": null,
+    "merchantName": null,
+    "severity": "Warning",
+    "message": "BANK_TIMEOUT (Banka zaman aşımı) hataları son 1 saatte %32 oranında arttı.",
+    "timestamp": "2026-06-08T16:10:00",
+    "category": "Payment"
+  },
+  {
+    "id": "ALT-006",
+    "deviceId": null,
+    "merchantName": "Demo Market",
+    "severity": "Warning",
+    "message": "Demo Market işyerinde QR_EXPIRED (QR kod süresi bitti) hataları yüksek seviyede.",
+    "timestamp": "2026-06-08T14:15:00",
+    "category": "Payment"
+  },
+  {
+    "id": "ALT-007",
+    "deviceId": "PMR-1008",
+    "merchantName": "Demo Market",
+    "severity": "Info",
+    "message": "PMR-1008 terminali bugün henüz hiç işlem almadı.",
+    "timestamp": "2026-06-08T16:00:00",
+    "category": "Telemetry"
+  },
+  {
+    "id": "ALT-008",
+    "deviceId": "PMR-1006",
+    "merchantName": "Fast Shop",
+    "severity": "Warning",
+    "message": "PMR-1006 terminalinin bataryası %15'in altına düştü (Şu an %12).",
+    "timestamp": "2026-06-08T16:28:00",
+    "category": "Telemetry"
+  }
+]
