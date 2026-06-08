@@ -2,6 +2,7 @@
 
 import { Cpu, Sliders } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import NotificationBell from "./notification-bell";
 
 interface HeaderNavProps {
   onOpenSimulation: () => void;
@@ -29,6 +30,9 @@ export default function HeaderNav({ onOpenSimulation }: HeaderNavProps) {
           <Sliders className="h-4 w-4" />
           <span className="text-xs font-medium">Simülasyon Paneli</span>
         </Button>
+
+        {/* Notification Bell */}
+        <NotificationBell />
 
         {/* User profile info */}
         <div className="h-9 pl-3 border-l border-border flex items-center gap-2">
